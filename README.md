@@ -127,8 +127,8 @@ otto-recsys/
 
 ## Liens
 
-- Vidéo : [https://drive.google.com/file/d/18KJ_cidIcsxyyJ7rM3yBFQi47cYr8ltM/view?usp=drive_link]
-- Compétition : https://www.kaggle.com/competitions/otto-recommender-system
+- Vidéo : [Vidéo explicative du Projet](https://drive.google.com/file/d/18KJ_cidIcsxyyJ7rM3yBFQi47cYr8ltM/view?usp=drive_link)
+- Compétition : [lien de compétition](https://www.kaggle.com/competitions/otto-recommender-system)
 
 ## Auteur
 
