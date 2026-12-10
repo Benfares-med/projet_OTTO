@@ -1,0 +1,24 @@
+# données et fichiers générés
+*.jsonl
+*.parquet
+*.pkl
+*.model
+*.csv
+*.zip
+*.log
+train_parts/
+test_parts/
+covisit_*_parts/
+checkpoints/
+w2v_corpus.txt
+
+# environnement
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+otto-env/
+
+# secrets
+.kaggle/
+access_token
+kaggle.json
