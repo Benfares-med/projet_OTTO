@@ -73,7 +73,7 @@ La meilleure version gagne environ +0,021 en public par rapport à la baseline. 
 
 ## Installation
 
-Python : `[VERSION_PYTHON]`
+Python : `[Python 3.14.3]`
 
 ```bash
 pip install -r requirements.txt
@@ -109,20 +109,25 @@ Ordinateur portable avec GPU NVIDIA RTX 4050 (6 Go de VRAM). Les traitements lou
 ## Contenu du dépôt
 
 ```
-README.md
-requirements.txt
-.gitignore
-codePython_Projet.ipynb
-docs/
-  presentation.pdf
-  speech.md
-  scores.png
+otto-recsys/
+├── README.md              ← le plus important
+├── requirements.txt
+├── .gitignore
+├── src/
+│   ├── convert.py         ← JSONL vers Parquet
+│   ├── covisit.py         ← matrice de co-visitation
+│   ├── covisit_buy.py     ← matrice panier/commande
+│   ├── covisit_extra.py   ← matrices b2b et short
+│   └── predict.py         ← baseline
+├── notebooks/
+│   └── Python_Projet.ipynb   ← validation, XGBoost, Word2Vec, v3b
+└── docs/
+    └── scores.png         ← capture de la page Submissions de Kaggle
 ```
 
 ## Liens
 
-- Présentation : `docs/presentation.pdf`
-- Vidéo : [LIEN_DE_LA_VIDEO]
+- Vidéo : [https://drive.google.com/file/d/18KJ_cidIcsxyyJ7rM3yBFQi47cYr8ltM/view?usp=drive_link]
 - Compétition : https://www.kaggle.com/competitions/otto-recommender-system
 
 ## Auteur
